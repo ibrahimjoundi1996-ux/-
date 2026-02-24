@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .prose {
+    color: #d4d4d8;
+  }
+  .prose h1, .prose h2, .prose h3, .prose h4 {
+    color: #f4f4f5;
+    font-weight: 600;
+    margin-top: 2em;
+    margin-bottom: 1em;
+  }
+  .prose h1 { font-size: 2.25em; }
+  .prose h2 { font-size: 1.5em; border-bottom: 1px solid #27272a; padding-bottom: 0.5em; }
+  .prose h3 { font-size: 1.25em; }
+  .prose p { margin-top: 1.25em; margin-bottom: 1.25em; line-height: 1.75; }
+  .prose ul { list-style-type: disc; padding-left: 1.625em; margin-top: 1.25em; margin-bottom: 1.25em; }
+  .prose ol { list-style-type: decimal; padding-left: 1.625em; margin-top: 1.25em; margin-bottom: 1.25em; }
+  .prose li { margin-top: 0.5em; margin-bottom: 0.5em; }
+  .prose strong { color: #f4f4f5; font-weight: 600; }
+  .prose blockquote { 
+    border-left-width: 0.25rem; 
+    border-color: #6366f1; 
+    padding-left: 1em; 
+    font-style: italic; 
+    color: #a1a1aa;
+    background: rgba(99, 102, 241, 0.05);
+    padding: 1rem;
+    border-radius: 0 0.5rem 0.5rem 0;
+  }
+  .prose code { 
+    color: #818cf8; 
+    background-color: #18181b; 
+    padding: 0.2em 0.4em; 
+    border-radius: 0.25rem; 
+    font-size: 0.875em; 
+  }
+}
